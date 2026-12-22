@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=686868&width=435&lines=loading+.+.+.)](https://git.io/typing-svg)
 
-![profile image](github readme graphic.png)
+![profile image](github_readme_graphic.png)
 
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
